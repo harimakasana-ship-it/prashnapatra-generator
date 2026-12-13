@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="gu">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>પ્રશ્નપત્ર જનરેટર</title>
+<meta name="description" content="ગુજરાતી માધ્યમ શાળા માટે પ્રશ્ન બેંક અને પ્રશ્નપત્ર જનરેટર (GSEB)">
+<meta name="theme-color" content="#17206a">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon-192.png">
+<link rel="apple-touch-icon" href="icon-192.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anek+Gujarati:wght@500;600;700&family=Noto+Sans+Gujarati:wght@400;500;600;700&family=Noto+Serif+Gujarati:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="app.css?v=2.0.0">
+<style id="pageSize">@page{size:A4 portrait;margin:0}</style>
+</head>
+<body>
+<div class="auth" id="auth"><div class="authc"><div class="logo">પ્ર</div><h1>પ્રશ્નપત્ર જનરેટર</h1><p>લોડ થઈ રહ્યું છે…</p></div></div>
+<div class="app" id="app" hidden>
+ <div class="shell">
+  <aside class="side" id="side"></aside>
+  <div class="body">
+   <header class="top">
+    <h1 id="ttl">મુખ્ય ડેશબોર્ડ</h1>
+    <span class="syn" id="syn"><i></i><span>સાચવાયેલું</span></span>
+    <button class="stdc hide-m" data-act="stdMenu"><i data-lucide="graduation-cap" class="ic"></i>ધોરણ 10</button>
+    <button class="um" data-act="userMenu" id="um"></button>
+   </header>
+   <main id="main"></main>
+   <nav class="bnav" id="bnav"></nav>
+  </div>
+ </div>
+ <div class="ov" id="ov"></div>
+ <div class="toast" id="toast" role="status"></div>
+</div>
+<div id="measure"></div>
+<div id="printArea"></div>
+<div id="pdfArea"></div>
+<script src="config.js?v=2.0.0"></script>
+<script src="https://cdn.jsdelivr.net/npm/lucide@0.460.0/dist/umd/lucide.min.js"></script>
+<script src="app.js?v=2.0.0"></script>
+</body>
+</html>

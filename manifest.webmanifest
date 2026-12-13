@@ -1,0 +1,16 @@
+{
+  "name": "પ્રશ્નપત્ર જનરેટર",
+  "short_name": "પ્રશ્નપત્ર",
+  "description": "ગુજરાતી માધ્યમ શાળા માટે પ્રશ્ન બેંક અને પ્રશ્નપત્ર જનરેટર",
+  "lang": "gu",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#17206a",
+  "theme_color": "#17206a",
+  "icons": [
+    {"src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any"},
+    {"src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any"},
+    {"src": "maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+  ]
+}
